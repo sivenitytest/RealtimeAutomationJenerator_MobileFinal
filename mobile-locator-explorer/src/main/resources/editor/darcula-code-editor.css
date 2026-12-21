@@ -1,0 +1,72 @@
+/* RichTextFX applies these style classes to segment Text nodes */
+.syntax-default {
+    -fx-fill: #d4d4d4;
+}
+
+.syntax-keyword {
+    -fx-fill: #cf8e6d;
+}
+
+.syntax-string {
+    -fx-fill: #6aab73;
+}
+
+.syntax-comment {
+    -fx-fill: #7a7e85;
+}
+
+.syntax-annotation {
+    -fx-fill: #bbb529;
+}
+
+.syntax-number {
+    -fx-fill: #2aacb8;
+}
+
+.syntax-type {
+    -fx-fill: #4ec9b0;
+}
+
+.syntax-function {
+    -fx-fill: #56a8f5;
+}
+
+.syntax-parameter {
+    -fx-fill: #c77dbb;
+}
+
+.syntax-error {
+    -fx-fill: #ff6b68;
+    -rtfx-underline: true;
+    -rtfx-underline-color: #bc3f3c;
+}
+
+.kotlin-code-editor-root {
+    -fx-background-color: #1e1f22;
+}
+
+.kotlin-code-editor {
+    -fx-background-color: #1e1f22;
+    -fx-control-inner-background: #1e1f22;
+    -fx-highlight-fill: #2d543d;
+    -fx-highlight-text-fill: #d4d4d4;
+    -fx-caret-color: #e8e8e8;
+}
+
+.kotlin-code-editor .paragraph-box:has-caret {
+    -fx-background-color: #2a2b2e;
+}
+
+.kotlin-code-editor .lineno {
+    -fx-background-color: #1e1f22;
+    -fx-text-fill: #5a5d63;
+    -fx-font-family: "JetBrains Mono", "Menlo", "Monaco", "Consolas", monospace;
+    -fx-font-size: 14px;
+    -fx-padding: 0 10 0 8;
+}
+
+.kotlin-code-editor .text {
+    -fx-font-family: "JetBrains Mono", "Menlo", "Monaco", "Consolas", monospace;
+    -fx-font-size: 14px;
+    -fx-fill: #d4d4d4;
+}
